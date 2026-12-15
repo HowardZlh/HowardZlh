@@ -55,7 +55,8 @@ One scroll wheel, four zoom levels: Earth, the Solar System on real Keplerian or
 ## Recent activity
 
 <!-- SHOWCASE:ACTIVITY:START -->
-_Nothing public in the last 90 days._
+1. ✅ Merged [#5 feat: twelve side-view snake looks, a daily rotation and custom heads](https://github.com/HowardZlh/github-action-shares/pull/5) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+2. ✅ Merged [#4 feat: add timezone input for the calendar's 'today'](https://github.com/HowardZlh/github-action-shares/pull/4) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
 <!-- SHOWCASE:ACTIVITY:END -->
 
 ## Get in touch
