@@ -55,9 +55,10 @@ One scroll wheel, four zoom levels: Earth, the Solar System on real Keplerian or
 ## Recent activity
 
 <!-- SHOWCASE:ACTIVITY:START -->
-1. 🚀 Released [v1.3.0](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.0) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-2. ✅ Merged [#5 feat: twelve side-view snake looks, a daily rotation and custom heads](https://github.com/HowardZlh/github-action-shares/pull/5) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-3. ✅ Merged [#4 feat: add timezone input for the calendar's 'today'](https://github.com/HowardZlh/github-action-shares/pull/4) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+1. 🚀 Released [v1.3.1](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.1) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+2. 🚀 Released [v1.3.0](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.0) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+3. ✅ Merged [#5 feat: twelve side-view snake looks, a daily rotation and custom heads](https://github.com/HowardZlh/github-action-shares/pull/5) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+4. ✅ Merged [#4 feat: add timezone input for the calendar's 'today'](https://github.com/HowardZlh/github-action-shares/pull/4) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
 <!-- SHOWCASE:ACTIVITY:END -->
 
 ## Get in touch
