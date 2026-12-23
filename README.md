@@ -55,11 +55,12 @@ One scroll wheel, four zoom levels: Earth, the Solar System on real Keplerian or
 ## Recent activity
 
 <!-- SHOWCASE:ACTIVITY:START -->
-1. ⬆️ Pushed to `main` in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-2. 🚀 Released [v1.3.1](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.1) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-3. 🚀 Released [v1.3.0](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.0) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-4. ✅ Merged [#5 feat: twelve side-view snake looks, a daily rotation and custom heads](https://github.com/HowardZlh/github-action-shares/pull/5) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
-5. ✅ Merged [#4 feat: add timezone input for the calendar's 'today'](https://github.com/HowardZlh/github-action-shares/pull/4) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+1. ✅ Merged [#20 chore: import opencode plugin, session contract and skill-harvest guard](https://github.com/HowardZlh/Guushu/pull/20) in [Guushu](https://github.com/HowardZlh/Guushu) · <sub>2026-12-23</sub>
+2. ⬆️ Pushed to `main` in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+3. 🚀 Released [v1.3.1](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.1) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+4. 🚀 Released [v1.3.0](https://github.com/HowardZlh/github-action-shares/releases/tag/v1.3.0) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+5. ✅ Merged [#5 feat: twelve side-view snake looks, a daily rotation and custom heads](https://github.com/HowardZlh/github-action-shares/pull/5) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
+6. ✅ Merged [#4 feat: add timezone input for the calendar's 'today'](https://github.com/HowardZlh/github-action-shares/pull/4) in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
 <!-- SHOWCASE:ACTIVITY:END -->
 
 ## Get in touch
