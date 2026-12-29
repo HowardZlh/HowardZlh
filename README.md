@@ -55,7 +55,7 @@ One scroll wheel, four zoom levels: Earth, the Solar System on real Keplerian or
 ## Recent activity
 
 <!-- SHOWCASE:ACTIVITY:START -->
-1. 🔀 Opened [#61 fix(ops): 运营日报与告警邮件改发 text+html 双部件内联样式](https://github.com/HowardZlh/stellar-odyssey/pull/61) in [stellar-odyssey](https://github.com/HowardZlh/stellar-odyssey) · <sub>2026-12-28</sub>
+1. ✅ Merged [#61 fix(ops): 运营日报与告警邮件改发 text+html 双部件内联样式](https://github.com/HowardZlh/stellar-odyssey/pull/61) in [stellar-odyssey](https://github.com/HowardZlh/stellar-odyssey) · <sub>2026-12-29</sub>
 2. ⬆️ Pushed to `main` in [Guushu](https://github.com/HowardZlh/Guushu) · <sub>2026-12-23</sub>
 3. ✅ Merged [#20 chore: import opencode plugin, session contract and skill-harvest guard](https://github.com/HowardZlh/Guushu/pull/20) in [Guushu](https://github.com/HowardZlh/Guushu) · <sub>2026-12-23</sub>
 4. ⬆️ Pushed to `main` in [github-action-shares](https://github.com/HowardZlh/github-action-shares) · <sub>2026-12-15</sub>
